@@ -1,0 +1,90 @@
+/* Ensure full-screen coverage and consistency with Home page */
+.about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  padding: 100px 2rem 2rem; /* Offset for fixed nav (~80px) */
+  background: linear-gradient(135deg, #1e3c72, #2a5298); /* Match Home gradient */
+  color: #fff;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Style the heading */
+.about h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Style the avatar image */
+.about img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Style the paragraph */
+.about p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+/* Style the download link as a button */
+.about a {
+  display: inline-block;
+  background-color: #ff7f50;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.about a:hover {
+  background-color: #ff5722;
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.about a:active {
+  transform: translateY(0);
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about {
+    padding: 100px 1rem 1rem;
+  }
+  .about h1 {
+    font-size: 2.2rem;
+  }
+  .about p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  .about img {
+    width: 150px;
+    height: 150px;
+  }
+  .about a {
+    width: 90%;
+    max-width: 300px;
+  }
+}

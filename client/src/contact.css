@@ -1,0 +1,129 @@
+/* Ensure full-screen coverage and consistency with other pages */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  padding: 100px 2rem 2rem; /* Offset for fixed nav (~80px) */
+  background: linear-gradient(135deg, #1e3c72, #2a5298); /* Match Home/About/Education/Projects/Services gradient */
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Style the heading */
+.contact h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Style the contact panel (form container) */
+.contact-panel {
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background for contrast */
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Style the form */
+.contact-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Style input fields and textarea */
+.contact-panel input,
+.contact-panel textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style textarea specifically */
+.contact-panel textarea {
+  min-height: 150px;
+  resize: vertical; /* Allow vertical resizing only */
+}
+
+/* Style placeholder text */
+.contact-panel input::placeholder,
+.contact-panel textarea::placeholder {
+  color: #666;
+}
+
+/* Style submit button */
+.contact-panel button {
+  background-color: #ff7f50;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect for button */
+.contact-panel button:hover {
+  background-color: #ff5722;
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Active effect for button */
+.contact-panel button:active {
+  transform: translateY(0);
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact {
+    padding: 100px 1rem 1rem;
+  }
+  .contact h1 {
+    font-size: 2.2rem;
+  }
+  .contact-panel {
+    padding: 1.5rem;
+    max-width: 500px;
+  }
+  .contact-panel input,
+  .contact-panel textarea {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+  .contact-panel button {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact h1 {
+    font-size: 1.8rem;
+  }
+  .contact-panel {
+    padding: 1rem;
+  }
+  .contact-panel input,
+  .contact-panel textarea {
+    font-size: 0.8rem;
+  }
+  .contact-panel button {
+    font-size: 0.8rem;
+  }
+}

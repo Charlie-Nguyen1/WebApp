@@ -1,0 +1,95 @@
+/* Ensure full-screen coverage and consistency with other pages */
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  padding: 100px 2rem 2rem; /* Offset for fixed nav (~80px) */
+  background: linear-gradient(135deg, #1e3c72, #2a5298); /* Match Home/About/Education gradient */
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Style the heading */
+.projects h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Style each project card */
+.project {
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background for contrast */
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+/* Style project images */
+.project img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Style project headings */
+.project h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+/* Style project paragraphs */
+.project p {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .projects {
+    padding: 100px 1rem 1rem;
+  }
+  .projects h1 {
+    font-size: 2.2rem;
+  }
+  .project {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .project h2 {
+    font-size: 1.5rem;
+  }
+  .project p {
+    font-size: 1rem;
+  }
+  .project img {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects h1 {
+    font-size: 1.8rem;
+  }
+  .project h2 {
+    font-size: 1.3rem;
+  }
+  .project p {
+    font-size: 0.9rem;
+  }
+  .project img {
+    max-width: 100%;
+  }
+}
